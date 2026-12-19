@@ -1,0 +1,20 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TaskManagerOOP",
+            "request": "launch",
+            "mainClass": "TaskManagerOOP",
+            "projectName": "StudentTaskManager_9ed1408"
+        },
+        {
+            "type": "java",
+            "name": "Run Student Task Manager",
+            "request": "launch",
+            "mainClass": "StudentTaskManager",
+            "vmArgs": "--module-path C:/Users/HP/Downloads/javafx-sdk-27.0.1.1/lib --add-modules javafx.controls --enable-native-access=javafx.graphics"
+        }
+    ]
+}
